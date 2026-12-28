@@ -40,3 +40,34 @@ nav a{
 nav a:hover{
     color:orange;
 }
+
+#home{
+    background-color: #eaf1f6;
+    text-align: center;
+    padding: 50px 30px;
+    color: #12304a;
+}
+
+#courses{
+    padding: 40px;
+    background-color: #f5f7fa;
+}
+
+#courses h2{
+    text-align: center;
+    color: #12304a;
+}
+
+.course-container{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.course-card {
+    background-color: white;
+    padding: 20px;
+    border: 1px solid #dddddd;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}

@@ -1,7 +1,32 @@
-h1 {
-    color:darkblue;
+header{
+    background-color: #12304a;
+    color: white;
+    text-align: center;
+    padding: 20px;
 }
 
-p {
-    font-size: 18px;
+h1{
+    font-size: 32px;
+}
+
+h2{
+    font-size: 20px;
+}
+
+body{
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.logo{
+    width: 80px;
+    height: auto;
+}
+
+nav{
+    background-color: #1d4b69;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding:15px;
 }

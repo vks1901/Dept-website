@@ -71,3 +71,33 @@ nav a:hover{
     border-radius: 10px;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
 }
+
+.course-card h3{
+    color: 12304a;
+}
+
+#faculty h2{
+    color: #12304a;
+}
+
+.faculty-container{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.faculty-card{
+    background-color: #f5f7fa;
+    padding: 20px;
+    border-radius: 10px;
+    width: 230px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.faculty-card img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+}
